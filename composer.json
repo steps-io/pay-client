@@ -1,0 +1,31 @@
+{
+    "name": "bytelayer/pay-client",
+    "description": "Laravel client for pay.bytelayer.com",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.0",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.2",
+        "illuminate/http": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^6.0|^7.0|^8.0|^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^9.5|^10.5|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": { "Bytelayer\\PayClient\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Bytelayer\\PayClient\\Tests\\": "tests/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["Bytelayer\\PayClient\\PayClientServiceProvider"]
+        }
+    },
+    "config": { "sort-packages": true },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
