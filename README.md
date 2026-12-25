@@ -69,3 +69,4 @@ Every call throws `PayException` with `status`, `errors` and the message from pa
 composer install
 vendor/bin/phpunit
 ```
+# pay-client
